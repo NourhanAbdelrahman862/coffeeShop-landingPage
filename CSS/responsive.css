@@ -1,0 +1,42 @@
+/* Responsive Design */
+@media (min-width: 992px) {
+    .offcanvas {
+        visibility: visible !important;
+        position: static !important;
+        background-color: transparent !important;
+        transform: none !important;
+        height: auto !important;
+        width: auto !important;
+        box-shadow: none !important;
+    }
+    .offcanvas-header {
+        display: none !important; /* إخفاء كلمة "Links" في الشاشات الكبيرة */
+    }
+    .navbar-toggler {
+        display: none !important; /* إخفاء أيقونة القائمة */
+    }
+}
+@media(max-width: 1024px) {
+    .lead{
+        width: 85%;
+    }
+}
+@media (max-width: 992px) {
+    .offcanvas-lg {
+        background-color: var(--primary-color) !important;
+    }
+    .offcanvas-title {
+        color: var(--button-color) !important;
+    }
+    .offcanvas-body .navbar-nav {
+        flex-direction: column !important;
+    }
+    .offcanvas-body .nav-link {
+        color: #fff !important;
+        font-size: 1.2rem;
+        padding: 10px 0;
+    }
+    .btn-close {
+        filter: invert(1) grayscale(100%) brightness(200%);
+    }
+}

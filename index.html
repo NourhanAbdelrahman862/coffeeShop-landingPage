@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/style.css"/>
+    <link rel="stylesheet" href="./CSS/responsive.css"/>
+    <title>Terra Coffee</title>
+</head>
+
+<body>
+    <header class="main-sec" id="Home">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+            <div class="container">
+                <a class="navbar-brand logo-font" href="index.html" style="font-size: 32px;">Terra Coffee</a>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="offcanvas-lg offcanvas-end" tabindex="-1" id="offcanvasNavbar">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title text-dark">Links</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav d-flex mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link px-lg-3" href="#Home">Home</a></li>
+                            <li class="nav-item"><a class="nav-link px-lg-3" href="#Menu">Menu</a></li>
+                            <li class="nav-item"><a class="nav-link px-lg-3" href="#About">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link px-lg-3" href="#WhyUs">Why Us</a></li>
+                            <li class="nav-item"><a class="nav-link px-lg-3" href="#Contact">Contact Us</a></li>
+                        </ul>
+                        <div class="d-flex align-items-center gap-3">
+                            <a href="#Menu" class="custom-btn">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container hero d-flex align-items-center">
+            <div class="row">
+                <div class="col-lg-8 col-md-12 text-white hero-content">
+                    <h5 class="fw-normal">We’ve got your morning covered with</h5>
+                    <h1 class="logo-font my-3">Coffee</h1>
+                    <p class="lead mb-4">It is best to start your day with a cup of coffee. Discover the best flavours coffee you will ever have. We provide the best for our customers.</p>
+                    <button class="custom-btn">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="features container mt-5" id="About">
+        <div class="row align-items-center justify-content-between">
+            <div class="col-lg-5 col-md-12 mb-4 mb-lg-0">
+                <div class="features-detailes">
+                    <h2 class="features-title title">Discover the best coffee</h2>
+                    <p class="features-description pragh py-3">Terra Coffee is a coffee shop that provides you with quality coffee that helps boost your productivity and helps build your mood. 
+Having a cup of coffee is good, but having a cup of real coffee is greater. 
+There is no doubt that you will enjoy this coffee more than others you have ever tasted.</p>
+                    <button class="features__button custom-btn">Learn More</button>
+                </div>
+            </div> 
+            <div class="col-lg-5 col-md-12">
+                <img src="images/stylized-cup-coffee-out-coffee-beans-flat-lay 1.webp" alt="Features Image" class="features__image img-fluid">
+            </div>  
+        </div>
+    </section>
+    <section class="products container my-5" id="Menu">
+        <div class="products-title text-center mb-4">
+            <h2 class="title mb-3">Enjoy a new blend of coffee style</h2>
+            <p class="pragh">Explore all flavours of coffee with us. There is always a new cup worth experiencing</p>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <img class="card-img-top" src="./images/Rectangle 7.webp" alt="Cappuccino">
+                    <div class="card-body">
+                        <h5 class="card-title">Cappuccino</h5>
+                        <p class="card-text">Coffee 50% | Milk 50%</p>
+                        <p class="card-price">$8.50</p>
+                        <a href="#" class="custom-btn">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <img class="card-img-top" src="./images/Rectangle 9.webp" alt="Chai Latte">
+                    <div class="card-body">
+                        <h5 class="card-title">Chai Latte</h5>
+                        <p class="card-text">Coffee 50% | Milk 50%</p>
+                        <p class="card-price">$8.50</p>
+                        <a href="#" class="custom-btn">Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <img class="card-img-top" src="./images/Rectangle 11.webp" alt="Macchiato">
+                    <div class="card-body">
+                        <h5 class="card-title">Macchiato</h5>
+                        <p class="card-text">Coffee 50% | Milk 50%</p>
+                        <p class="card-price">$8.50</p>
+                        <a href="#" class="custom-btn">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <img class="card-img-top" src="./images/Rectangle 13.webp" alt="Expresso">
+                    <div class="card-body">
+                        <h5 class="card-title ">Expresso</h5>
+                        <p class="card-text">Coffee 50% | Milk 50%</p>
+                        <p class="card-price">$8.50</p>
+                        <a href="#" class="custom-btn">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="why-us container my-5" id="WhyUs">
+        <div class="text-center">
+            <h2 class="title mb-3">Why are we different?</h2>
+            <p class="pragh">We don’t just make your coffee, we make your day!</p>
+        </div>
+        <div class="row mt-4">
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <div >
+                        <img src="./images/coffee-beans 1.svg" alt="Supreme Beans" class="icon-image">
+                    </div>
+                    <h4 class="card-title">Supreme Beans</h4>
+                    <p class="card-text pragh">Beans that provides great taste</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <div class="icon-wrapper">
+                        <img src="./images/badge 1.svg" alt="High Quality" class="icon-image">
+                    </div>
+                    <h4 class="card-title">High Quality</h4>
+                    <p class="card-text pragh">We provide the highest quality</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <div class="icon-wrapper">
+                        <img src="./images/coffee-cup 1.svg" alt="Extraordinary" class="icon-image">
+                    </div>
+                    <h4 class="card-title">Extraordinary</h4>
+                    <p class="card-text pragh">Coffee like you have never tasted</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card">
+                    <div class="icon-wrapper">
+                        <img src="./images/best-price 1.svg" alt="Affordable Price" class="icon-image">
+                    </div>
+                    <h4 class="card-title">Affordable Price</h4>
+                    <p class="card-text pragh">Our Coffee prices are easy to afford</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="text-center">
+            <p class="pragh mt-4 mb-1">Great ideas start with great coffee, Lets help you achieve that</p>
+            <h4 class="sub-title mb-4">Get started today.</h4>
+            <button class="custom-btn join-btn">Join Us</button>
+        </div>
+    </section>
+    
+    <section class="feedback container my-5">
+        <div class="feedback-title text-center mb-4">
+            <h2 class="title">Our coffee perfection feedback</h2>
+            <p class="pragh">Our customers has amazing things to say about us</p>
+
+            <div id="feedbackCarousel" class="carousel slide feedback-card mx-auto shadow" data-bs-ride="carousel" data-bs-interval="3000">
+
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+
+                <div class="carousel-inner p-5">
+                    <div class="carousel-item active">
+                        <p class="feedback-text">"The coffee here is unparalleled. Each cup is brewed to perfection, and you can really taste the quality of the beans. It's my go-to spot for a mid-day energy boost and a peaceful environment to think."</p>
+                        <h4 class="customer-name mt-4">Jonny Thomas</h4>
+                        <p class="customer-job">Project Manager</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p class="feedback-text">"I love the aesthetic of the cafe as much as the coffee! The latte art is always beautiful, and the flavor is smooth and rich. It's the perfect place to get some creative work done while enjoying a hot mug."</p>
+                        <h4 class="customer-name mt-4">Sarah Ahmed</h4>
+                        <p class="customer-job">Graphic Designer</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p class="feedback-text">"A hidden gem! The atmosphere is so cozy and welcoming. I highly recommend their signature brew; it has a unique aroma that you won't find anywhere else. Definitely a 5-star experience every time."</p>
+                        <h4 class="customer-name mt-4">Lila Vance</h4>
+                        <p class="customer-job">Content Creator</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p class="feedback-text">"Great vibes and even better coffee. I often hold my client meetings here, and everyone is always impressed with the quality. The 'Bean Scene' team really knows their craft."</p>
+                        <h4 class="customer-name mt-4">David Miller</h4>
+                        <p class="customer-job">Marketing Consultant</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <p class="feedback-text">"Affordable and premium quality at the same time. Their mocha is my absolute favorite—not too sweet, just the right amount of chocolate and coffee. It's my favorite study spot during finals week."</p>
+                        <h4 class="customer-name mt-4">Emma Wilson</h4>
+                        <p class="customer-job">Student</p>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev custom-arrow" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="prev">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+                <button class="carousel-control-next custom-arrow" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="next">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        
+    </section>
+    <section class="subscribe container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8 col-sm-12">
+                <div class="subscribe-title text-center mb-4">
+                    <h2 class="title">Subscribe to get the Latest News</h2>
+                    <p class="pragh">Don’t miss out on our latest news, updates, tips and special offers</p>
+                </div>
+                <form action="https://formspree.io/f/your-unique-id" method="POST" class="d-flex justify-content-center">
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Enter your email" required name="email">
+                        <button class="custom-btn" type="submit">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer py-5 mt-5" id="Contact">
+        <div class="container">
+            <div class="row gap-5">
+                <div class="col-lg-3 col-md-12">
+                    <h2 class="logo-font fs-1 mb-4">
+                        <a class="navbar-brand" href="index.html">Terra Coffee</a>
+                    </h2>
+                    <p class="footer-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+                    <ul class="list-unstyled socialmedia-links">
+                        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-12">
+                    <h5>About</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#WhyUs">Features</a></li>
+                        <li><a href="#">News & Blogs</a></li>
+                        <li><a href="#">Help & Supports</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-12">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">How we work</a></li>
+                        <li><a href="#">Terms of service</a></li>
+                        <li><a href="#Menu">Pricing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Akshya Nagar 1st Block 1st Cross, Rammurthy nagar, Bangalore-560016</a></li>
+                        <li><a href="tel:+12028882132">+1 202-888-2132</a></li>
+                        <li><a href="mailto:terracoffee@mail.com">terracoffee@mail.com</a></li>
+                        <li><a href="index.html">www.terracoffee.com</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+

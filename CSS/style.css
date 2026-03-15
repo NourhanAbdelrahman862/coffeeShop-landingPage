@@ -1,0 +1,220 @@
+/* General Style */
+body{
+  box-sizing: border-box;
+  font-family: "Playfair Display", serif;
+}
+:root{
+  --primary-color: #603809;
+  --card-color: #fff9f1;
+  --card-color-hover: #ffeed8;
+  --button-color: #f9c06a;
+  --button-shadow: rgba(249, 192, 106, 0.3);
+  --text-color: rgba(0, 0, 0, 0.5);
+  }
+a{
+  text-decoration: none;
+}
+ul{
+  list-style-type: none;
+}
+/* General Style For All Buttons */
+.custom-btn{
+  color: #000;
+  background-color: var(--button-color);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 10px 20px var(--button-shadow);
+  transition: all 0.3s ease;
+}     
+.custom-btn:hover {
+    transform: translateY(-5px);
+}
+/* General Style For Most Paragraphs */
+.pragh{
+  white-space: pre-wrap;
+  font-size: 0.92rem;
+  line-height: 1.75rem;
+  color: var(--text-color);
+}
+/* General Style For All Titles Of Sections */
+.title {
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 2.4rem;
+}
+
+/* Header Section */
+.logo-font {
+  font-family: "Clicker Script", cursive;
+  color: #fff;
+}
+h1.logo-font {
+  font-size: clamp(4rem, 10vw, 10rem);
+  margin: 20px 0;
+}
+.main-sec {
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/coffee_image.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+.navbar {
+    padding: 20px 0;
+}
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+.nav-link:hover,
+.navbar-brand.logo-font:hover {
+    color: var(--button-color) !important;
+}
+.hero {
+  flex-grow: 1;
+  align-items: center;
+}
+.lead {
+  font-size: 1.2rem;
+  text-align: justify;
+  width: 70%;
+  max-width: 100%;
+  margin-bottom: 2rem;
+}
+
+/* Products Section */
+.card{
+  border-radius: 0px;
+  border: 1px solid var(--card-color-hover);
+  text-align: center;
+  background-color: var(--card-color);
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+.card:hover{
+  transform: translateY(-20px);
+}
+.card-img-top{
+  border-radius: 0px;
+}
+.card-title,
+.card-price,
+.sub-title,
+.customer-name{
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+/* Why Us Section */
+.why-us .card{
+  padding: 40px 30px;
+}
+.why-us .card-title{
+  margin: 30px 0px 15px;
+}
+.why-us .card:hover{
+  background-color: var(--card-color-hover);
+}
+.join-btn{
+  padding: 10px 35px;
+}
+
+/* Feedback Section */
+.feedback-card {
+  background-color: var(--card-color);
+  border: 1px solid var(--card-color-hover);
+  padding: 80px 30px;
+  width: 90%;
+  margin: auto;
+  position: relative;
+}
+.quote-icon {
+  font-size: 60px;
+  color: var(--primary-color); 
+  position: absolute;
+  top: 30px;
+  left: 40px;
+}
+.feedback-text,
+.customer-job{
+  color: var(--text-color);
+  font-weight: bold;
+}
+.carousel-control-prev.custom-arrow { 
+  left: -22px; 
+} 
+.carousel-control-next.custom-arrow { 
+  right: -22px; 
+}
+.custom-arrow {
+  width: 45px;
+  height: 45px;
+  background-color: var(--button-color); 
+  color: #000;           
+  border-radius: 5px;       
+  opacity: 1;                
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  transition: all 0.3s ease;
+}
+.custom-arrow:hover {
+    background-color: #e4ae5b;
+    color: #fff;
+    opacity: 1;
+}
+
+/* Subscribe Section */
+.input-group .form-control,
+.input-group .custom-btn {
+  padding: 12px 20px;
+}
+.input-group .form-control{
+  border-top-left-radius: 7px;
+  border-bottom-left-radius: 7px;
+}
+.subscribe .custom-btn{
+  border-top-right-radius: 7px;
+  border-bottom-right-radius: 7px;;
+}
+::placeholder {
+  color: #888 !important;
+}
+
+/* Footer Section */
+.footer{
+  /* height: 40vh; */
+  color: #fff;
+  background: linear-gradient(var(--primary-color), #8c5311);
+}
+.footer-desc{
+  text-align: justify;
+}
+.footer h5{
+  margin-bottom: 40px;
+  margin-top: 20px;
+}
+.footer a{
+  color: #fff !important;
+}
+.footer li{
+  margin-bottom: 20px
+}
+.footer a:hover{
+  color:  var(--button-color) !important;
+}
+.socialmedia-links{
+  display: flex;
+  font-size: 20px;
+  gap: 15px;
+}
+
+
+
